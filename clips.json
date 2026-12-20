@@ -7,9 +7,93 @@
     "rawUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id/main/",
     "githubUrl": "https://github.com/priyohadicardinata9/mrv-id"
   },
-  "generatedAt": "2026-12-20T07:30:48Z",
-  "count": 3,
+  "generatedAt": "2026-12-20T08:09:34Z",
+  "count": 4,
   "clips": [
+    {
+      "id": "Avengers_ Age Of Ultron",
+      "folder": "Avengers_ Age Of Ultron",
+      "title": "Avengers_ Age Of Ultron",
+      "description": "",
+      "tags": [],
+      "repo": "priyohadicardinata9/mrv-id-data-4",
+      "branch": "main",
+      "src": "Avengers_ Age Of Ultron/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-4/main/Avengers_%20Age%20Of%20Ultron/master.m3u8",
+      "thumbnail": "Avengers_ Age Of Ultron/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-4/main/Avengers_%20Age%20Of%20Ultron/thumb.jpg",
+      "duration": 8475.34,
+      "durationLabel": "2:21:15",
+      "segments": 2119,
+      "fileCount": 3547,
+      "sizeMB": 6596.99,
+      "createdAt": "2026-12-20T07:44:55Z",
+      "imdbId": "tt2395427",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        },
+        {
+          "id": "audio_ja",
+          "lang": "ja",
+          "label": "Japanese",
+          "default": false,
+          "uri": "audio_ja/index.m3u8"
+        },
+        {
+          "id": "audio_zh",
+          "lang": "zh",
+          "label": "Mandarin",
+          "default": false,
+          "uri": "audio_zh/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Avengers_ Age Of Ultron/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-4/main/Avengers_%20Age%20Of%20Ultron/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Avengers_ Age Of Ultron/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-4/main/Avengers_%20Age%20Of%20Ultron/subs/english_cc.vtt",
+          "default": false
+        },
+        {
+          "id": "japanese",
+          "lang": "ja",
+          "label": "Japanese",
+          "src": "Avengers_ Age Of Ultron/subs/japanese.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-4/main/Avengers_%20Age%20Of%20Ultron/subs/japanese.vtt",
+          "default": false
+        },
+        {
+          "id": "chinese",
+          "lang": "zh",
+          "label": "Chinese",
+          "src": "Avengers_ Age Of Ultron/subs/chinese.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-4/main/Avengers_%20Age%20Of%20Ultron/subs/chinese.vtt",
+          "default": false
+        }
+      ]
+    },
     {
       "id": "Marvel Studios' Avengers_ Endgame",
       "folder": "Marvel Studios' Avengers_ Endgame",
