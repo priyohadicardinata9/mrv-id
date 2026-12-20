@@ -7,13 +7,13 @@
     "rawUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id/main/",
     "githubUrl": "https://github.com/priyohadicardinata9/mrv-id"
   },
-  "generatedAt": "2026-12-20T11:24:47Z",
+  "generatedAt": "2026-12-20T12:29:09Z",
   "count": 12,
   "clips": [
     {
       "id": "Avengers_ Age Of Ultron",
       "folder": "Avengers_ Age Of Ultron",
-      "title": "Avengers_ Age Of Ultron",
+      "title": "Avengers: Age of Ultron",
       "description": "",
       "tags": [],
       "repo": "priyohadicardinata9/mrv-id-data-4",
@@ -529,7 +529,7 @@
     {
       "id": "Marvel Studios' Avengers_ Endgame",
       "folder": "Marvel Studios' Avengers_ Endgame",
-      "title": "Marvel Studios' Avengers_ Endgame",
+      "title": "Avengers: Endgame",
       "description": "",
       "tags": [],
       "repo": "priyohadicardinata9/mrv-id-data-3",
@@ -544,7 +544,7 @@
       "fileCount": 4541,
       "sizeMB": 8289.53,
       "createdAt": "2026-12-20T06:58:35Z",
-      "imdbId": "tt10240638",
+      "imdbId": "tt4154796",
       "audioTracks": [
         {
           "id": "audio_id",
@@ -608,12 +608,13 @@
           "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-3/main/Marvel%20Studios%27%20Avengers_%20Endgame/subs/chinese.vtt",
           "default": false
         }
-      ]
+      ],
+      "thumbVersion": "1797769746"
     },
     {
       "id": "Marvel Studios' Avengers_ Infinity War",
       "folder": "Marvel Studios' Avengers_ Infinity War",
-      "title": "Marvel Studios' Avengers_ Infinity War",
+      "title": "Avengers: Infinity War",
       "description": "",
       "tags": [],
       "repo": "priyohadicardinata9/mrv-id-data-2",
