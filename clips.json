@@ -7,9 +7,93 @@
     "rawUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id/main/",
     "githubUrl": "https://github.com/priyohadicardinata9/mrv-id"
   },
-  "generatedAt": "2026-12-20T06:36:21Z",
-  "count": 2,
+  "generatedAt": "2026-12-20T07:30:48Z",
+  "count": 3,
   "clips": [
+    {
+      "id": "Marvel Studios' Avengers_ Endgame",
+      "folder": "Marvel Studios' Avengers_ Endgame",
+      "title": "Marvel Studios' Avengers_ Endgame",
+      "description": "",
+      "tags": [],
+      "repo": "priyohadicardinata9/mrv-id-data-3",
+      "branch": "main",
+      "src": "Marvel Studios' Avengers_ Endgame/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-3/main/Marvel%20Studios%27%20Avengers_%20Endgame/master.m3u8",
+      "thumbnail": "Marvel Studios' Avengers_ Endgame/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-3/main/Marvel%20Studios%27%20Avengers_%20Endgame/thumb.jpg",
+      "duration": 10868.57,
+      "durationLabel": "3:01:09",
+      "segments": 2717,
+      "fileCount": 4541,
+      "sizeMB": 8289.53,
+      "createdAt": "2026-12-20T06:58:35Z",
+      "imdbId": "tt10240638",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        },
+        {
+          "id": "audio_ja",
+          "lang": "ja",
+          "label": "Japanese",
+          "default": false,
+          "uri": "audio_ja/index.m3u8"
+        },
+        {
+          "id": "audio_zh",
+          "lang": "zh",
+          "label": "Mandarin",
+          "default": false,
+          "uri": "audio_zh/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Marvel Studios' Avengers_ Endgame/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-3/main/Marvel%20Studios%27%20Avengers_%20Endgame/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Marvel Studios' Avengers_ Endgame/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-3/main/Marvel%20Studios%27%20Avengers_%20Endgame/subs/english_cc.vtt",
+          "default": false
+        },
+        {
+          "id": "japanese",
+          "lang": "ja",
+          "label": "Japanese",
+          "src": "Marvel Studios' Avengers_ Endgame/subs/japanese.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-3/main/Marvel%20Studios%27%20Avengers_%20Endgame/subs/japanese.vtt",
+          "default": false
+        },
+        {
+          "id": "chinese",
+          "lang": "zh",
+          "label": "Chinese",
+          "src": "Marvel Studios' Avengers_ Endgame/subs/chinese.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-3/main/Marvel%20Studios%27%20Avengers_%20Endgame/subs/chinese.vtt",
+          "default": false
+        }
+      ]
+    },
     {
       "id": "Marvel Studios' Avengers_ Infinity War",
       "folder": "Marvel Studios' Avengers_ Infinity War",
