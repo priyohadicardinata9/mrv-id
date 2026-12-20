@@ -7,9 +7,93 @@
     "rawUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id/main/",
     "githubUrl": "https://github.com/priyohadicardinata9/mrv-id"
   },
-  "generatedAt": "2026-12-20T05:47:01Z",
-  "count": 1,
+  "generatedAt": "2026-12-20T06:36:21Z",
+  "count": 2,
   "clips": [
+    {
+      "id": "Marvel Studios' Avengers_ Infinity War",
+      "folder": "Marvel Studios' Avengers_ Infinity War",
+      "title": "Marvel Studios' Avengers_ Infinity War",
+      "description": "",
+      "tags": [],
+      "repo": "priyohadicardinata9/mrv-id-data-2",
+      "branch": "main",
+      "src": "Marvel Studios' Avengers_ Infinity War/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-2/main/Marvel%20Studios%27%20Avengers_%20Infinity%20War/master.m3u8",
+      "thumbnail": "Marvel Studios' Avengers_ Infinity War/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-2/main/Marvel%20Studios%27%20Avengers_%20Infinity%20War/thumb.jpg",
+      "duration": 8957.7,
+      "durationLabel": "2:29:18",
+      "segments": 2239,
+      "fileCount": 3747,
+      "sizeMB": 7204.59,
+      "createdAt": "2026-12-20T06:06:41Z",
+      "imdbId": "tt4154756",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        },
+        {
+          "id": "audio_ja",
+          "lang": "ja",
+          "label": "Japanese",
+          "default": false,
+          "uri": "audio_ja/index.m3u8"
+        },
+        {
+          "id": "audio_zh",
+          "lang": "zh",
+          "label": "Mandarin",
+          "default": false,
+          "uri": "audio_zh/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Marvel Studios' Avengers_ Infinity War/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-2/main/Marvel%20Studios%27%20Avengers_%20Infinity%20War/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Marvel Studios' Avengers_ Infinity War/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-2/main/Marvel%20Studios%27%20Avengers_%20Infinity%20War/subs/english_cc.vtt",
+          "default": false
+        },
+        {
+          "id": "japanese",
+          "lang": "ja",
+          "label": "Japanese",
+          "src": "Marvel Studios' Avengers_ Infinity War/subs/japanese.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-2/main/Marvel%20Studios%27%20Avengers_%20Infinity%20War/subs/japanese.vtt",
+          "default": false
+        },
+        {
+          "id": "chinese",
+          "lang": "zh",
+          "label": "Chinese",
+          "src": "Marvel Studios' Avengers_ Infinity War/subs/chinese.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-2/main/Marvel%20Studios%27%20Avengers_%20Infinity%20War/subs/chinese.vtt",
+          "default": false
+        }
+      ]
+    },
     {
       "id": "Marvel's The Avengers",
       "folder": "Marvel's The Avengers",
