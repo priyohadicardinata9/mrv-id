@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id/main/",
     "githubUrl": "https://github.com/priyohadicardinata9/mrv-id"
   },
-  "generatedAt": "2026-12-20T10:58:49Z",
-  "count": 11,
+  "generatedAt": "2026-12-20T11:24:47Z",
+  "count": 12,
   "clips": [
     {
       "id": "Avengers_ Age Of Ultron",
@@ -468,6 +468,60 @@
           "label": "English (Forced)",
           "src": "Iron Man 2/subs/english_forced.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-11/main/Iron%20Man%202/subs/english_forced.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "Iron Man 3",
+      "folder": "Iron Man 3",
+      "title": "Iron Man 3",
+      "description": "",
+      "tags": [],
+      "repo": "priyohadicardinata9/mrv-id-data-12",
+      "branch": "main",
+      "src": "Iron Man 3/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-12/main/Iron%20Man%203/master.m3u8",
+      "thumbnail": "Iron Man 3/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-12/main/Iron%20Man%203/thumb.jpg",
+      "duration": 7829.95,
+      "durationLabel": "2:10:30",
+      "segments": 1305,
+      "fileCount": 1967,
+      "sizeMB": 4596.64,
+      "createdAt": "2026-12-20T11:06:11Z",
+      "imdbId": "tt1300854",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Iron Man 3/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-12/main/Iron%20Man%203/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Iron Man 3/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-12/main/Iron%20Man%203/subs/english_cc.vtt",
           "default": false
         }
       ]
