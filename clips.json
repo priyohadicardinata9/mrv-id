@@ -1,0 +1,106 @@
+{
+  "repo": {
+    "owner": "priyohadicardinata9",
+    "name": "mrv-id",
+    "branch": "main",
+    "pagesUrl": "https://priyohadicardinata9.github.io/mrv-id/",
+    "rawUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id/main/",
+    "githubUrl": "https://github.com/priyohadicardinata9/mrv-id"
+  },
+  "generatedAt": "2026-12-20T05:47:01Z",
+  "count": 1,
+  "clips": [
+    {
+      "id": "Marvel's The Avengers",
+      "folder": "Marvel's The Avengers",
+      "title": "Marvel's The Avengers",
+      "description": "",
+      "tags": [],
+      "repo": "priyohadicardinata9/mrv-id-data-1",
+      "branch": "main",
+      "src": "Marvel's The Avengers/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-1/main/Marvel%27s%20The%20Avengers/master.m3u8",
+      "thumbnail": "Marvel's The Avengers/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-1/main/Marvel%27s%20The%20Avengers/thumb.jpg",
+      "duration": 8572.94,
+      "durationLabel": "2:22:53",
+      "segments": 2143,
+      "fileCount": 3588,
+      "sizeMB": 6821.3,
+      "createdAt": "2026-12-20T05:08:25Z",
+      "imdbId": "tt0848228",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        },
+        {
+          "id": "audio_ja",
+          "lang": "ja",
+          "label": "Japanese",
+          "default": false,
+          "uri": "audio_ja/index.m3u8"
+        },
+        {
+          "id": "audio_zh",
+          "lang": "zh",
+          "label": "Mandarin",
+          "default": false,
+          "uri": "audio_zh/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Marvel's The Avengers/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-1/main/Marvel%27s%20The%20Avengers/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Marvel's The Avengers/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-1/main/Marvel%27s%20The%20Avengers/subs/english_cc.vtt",
+          "default": false
+        },
+        {
+          "id": "english_forced",
+          "lang": "en",
+          "label": "English (Forced)",
+          "src": "Marvel's The Avengers/subs/english_forced.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-1/main/Marvel%27s%20The%20Avengers/subs/english_forced.vtt",
+          "default": false
+        },
+        {
+          "id": "japanese",
+          "lang": "ja",
+          "label": "Japanese",
+          "src": "Marvel's The Avengers/subs/japanese.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-1/main/Marvel%27s%20The%20Avengers/subs/japanese.vtt",
+          "default": false
+        },
+        {
+          "id": "chinese",
+          "lang": "zh",
+          "label": "Chinese",
+          "src": "Marvel's The Avengers/subs/chinese.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-1/main/Marvel%27s%20The%20Avengers/subs/chinese.vtt",
+          "default": false
+        }
+      ]
+    }
+  ]
+}
