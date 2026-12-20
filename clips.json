@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id/main/",
     "githubUrl": "https://github.com/priyohadicardinata9/mrv-id"
   },
-  "generatedAt": "2026-12-20T10:35:14Z",
-  "count": 10,
+  "generatedAt": "2026-12-20T10:58:49Z",
+  "count": 11,
   "clips": [
     {
       "id": "Avengers_ Age Of Ultron",
@@ -406,6 +406,68 @@
           "label": "English (Forced)",
           "src": "Iron Man/subs/english_forced.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-7/main/Iron%20Man/subs/english_forced.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "Iron Man 2",
+      "folder": "Iron Man 2",
+      "title": "Iron Man 2",
+      "description": "",
+      "tags": [],
+      "repo": "priyohadicardinata9/mrv-id-data-11",
+      "branch": "main",
+      "src": "Iron Man 2/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-11/main/Iron%20Man%202/master.m3u8",
+      "thumbnail": "Iron Man 2/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-11/main/Iron%20Man%202/thumb.jpg",
+      "duration": 7471.86,
+      "durationLabel": "2:04:32",
+      "segments": 1245,
+      "fileCount": 1878,
+      "sizeMB": 4397.66,
+      "createdAt": "2026-12-20T10:42:09Z",
+      "imdbId": "tt1228705",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Iron Man 2/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-11/main/Iron%20Man%202/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Iron Man 2/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-11/main/Iron%20Man%202/subs/english_cc.vtt",
+          "default": false
+        },
+        {
+          "id": "english_forced",
+          "lang": "en",
+          "label": "English (Forced)",
+          "src": "Iron Man 2/subs/english_forced.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-11/main/Iron%20Man%202/subs/english_forced.vtt",
           "default": false
         }
       ]
