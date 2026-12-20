@@ -7,8 +7,8 @@
     "rawUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id/main/",
     "githubUrl": "https://github.com/priyohadicardinata9/mrv-id"
   },
-  "generatedAt": "2026-12-20T08:09:34Z",
-  "count": 4,
+  "generatedAt": "2026-12-20T08:43:59Z",
+  "count": 5,
   "clips": [
     {
       "id": "Avengers_ Age Of Ultron",
@@ -90,6 +90,90 @@
           "label": "Chinese",
           "src": "Avengers_ Age Of Ultron/subs/chinese.vtt",
           "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-4/main/Avengers_%20Age%20Of%20Ultron/subs/chinese.vtt",
+          "default": false
+        }
+      ]
+    },
+    {
+      "id": "Guardians of the Galaxy",
+      "folder": "Guardians of the Galaxy",
+      "title": "Guardians of the Galaxy",
+      "description": "",
+      "tags": [],
+      "repo": "priyohadicardinata9/mrv-id-data-5",
+      "branch": "main",
+      "src": "Guardians of the Galaxy/master.m3u8",
+      "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-5/main/Guardians%20of%20the%20Galaxy/master.m3u8",
+      "thumbnail": "Guardians of the Galaxy/thumb.jpg",
+      "remoteThumbnail": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-5/main/Guardians%20of%20the%20Galaxy/thumb.jpg",
+      "duration": 7247.57,
+      "durationLabel": "2:00:48",
+      "segments": 1812,
+      "fileCount": 3032,
+      "sizeMB": 5479.82,
+      "createdAt": "2026-12-20T08:24:36Z",
+      "imdbId": "tt2015381",
+      "audioTracks": [
+        {
+          "id": "audio_id",
+          "lang": "id",
+          "label": "Indonesia",
+          "default": true,
+          "uri": "audio_id/index.m3u8"
+        },
+        {
+          "id": "audio_en",
+          "lang": "en",
+          "label": "English",
+          "default": false,
+          "uri": "audio_en/index.m3u8"
+        },
+        {
+          "id": "audio_ja",
+          "lang": "ja",
+          "label": "Japanese",
+          "default": false,
+          "uri": "audio_ja/index.m3u8"
+        },
+        {
+          "id": "audio_zh",
+          "lang": "zh",
+          "label": "Mandarin",
+          "default": false,
+          "uri": "audio_zh/index.m3u8"
+        }
+      ],
+      "subtitles": [
+        {
+          "id": "indonesia",
+          "lang": "id",
+          "label": "Indonesia",
+          "src": "Guardians of the Galaxy/subs/indonesia.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-5/main/Guardians%20of%20the%20Galaxy/subs/indonesia.vtt",
+          "default": true
+        },
+        {
+          "id": "english_cc",
+          "lang": "en",
+          "label": "English (CC)",
+          "src": "Guardians of the Galaxy/subs/english_cc.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-5/main/Guardians%20of%20the%20Galaxy/subs/english_cc.vtt",
+          "default": false
+        },
+        {
+          "id": "japanese",
+          "lang": "ja",
+          "label": "Japanese",
+          "src": "Guardians of the Galaxy/subs/japanese.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-5/main/Guardians%20of%20the%20Galaxy/subs/japanese.vtt",
+          "default": false
+        },
+        {
+          "id": "chinese",
+          "lang": "zh",
+          "label": "Chinese",
+          "src": "Guardians of the Galaxy/subs/chinese.vtt",
+          "remoteUrl": "https://raw.githubusercontent.com/priyohadicardinata9/mrv-id-data-5/main/Guardians%20of%20the%20Galaxy/subs/chinese.vtt",
           "default": false
         }
       ]
